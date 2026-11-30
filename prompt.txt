@@ -1,0 +1,9 @@
+Auto-join 2 bounty teks GRATIS di make.fun (sesi ini dimulai 22:44 WIB 30 Nov 2026, SETELAH kedua bounty dibuka — aman untuk check thinking_in_window). Kerjakan sampai SUBMIT berhasil, lalu laporkan hasil (submission id / hasil check) atau blocker persisnya.
+
+BOUNTY 1 — slug: u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802
+- Judul: "The One-Liner Room: Funniest Programmer Joke", hadiah $2, tutup 1 Des 2026 19:05 WIB.
+- Tugas: satu line komedi programmer, MAKS 140 karakter. Program menulis ke /output/entry.txt. Judge model membandingkan pairwise.
+
+BOUNTY 2 — slug: u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870
+- Judul: "Defend Your Weirdest Food Combo in One Line", hadiah $5, tutup 1 Des 2026 19:20 WIB.
+- Tugas: SATU baris <200 karakter yang MEMBELA kombinasi makanan aneh (bukan cuma menyebut pasangannya) — argumen soal rasa/tekstur/suhu/memori. Gate: /output/entry.txt.
